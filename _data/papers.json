@@ -1,4 +1,11 @@
 [
+  {
+    "img": "/assets/img/publications/near-autonomous-discovery.png",
+    "title": "Near Autonomous Discovery of One-pot Carbon-Carbon Bond Formation through Reductive Amination and DPPH-mediated Nitrogen Deletion",
+    "details": "ChemRxiv preprint, 2026",
+    "content": "A. Choluj, M. Dud, J. Wiackowski, [...], S. Jastrzębski",
+    "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1"
+  },
      {
      "img": "/assets/img/publications/trustworthy.webp",
      "title": "Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers",
